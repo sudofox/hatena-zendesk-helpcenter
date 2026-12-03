@@ -1,0 +1,32 @@
+{
+  "article": {
+    "id": 64910402566937,
+    "url": "https://hatena.zendesk.com/api/v2/help_center/ja/articles/64910402566937.json",
+    "html_url": "https://hatena.zendesk.com/hc/ja/articles/64910402566937",
+    "author_id": 383252406071,
+    "comments_disabled": true,
+    "draft": false,
+    "promoted": false,
+    "position": 0,
+    "vote_sum": 0,
+    "vote_count": 0,
+    "upvote_count": 0,
+    "downvote_count": 0,
+    "section_id": 52153812940185,
+    "created_at": "2026-12-01T06:42:30Z",
+    "updated_at": "2026-12-03T02:52:54Z",
+    "name": "【はてなブログ】【Androidアプリ】記事にリンクを挿入する",
+    "title": "【はてなブログ】【Androidアプリ】記事にリンクを挿入する",
+    "source_locale": "ja",
+    "locale": "ja",
+    "outdated": false,
+    "outdated_locales": [],
+    "edited_at": "2026-12-03T02:52:54Z",
+    "user_segment_id": null,
+    "user_segment_ids": [],
+    "permission_group_id": 972331,
+    "content_tag_ids": [],
+    "label_names": [],
+    "body": "<p>編集画面から、ほかのページへのリンクを挿入できます。リンクの表示のしかたは3種類から選べます。</p><h2 id=\"h_01M8R4GVSE100VE6YVPMJ8PEKW\">リンクの表示のしかた</h2><ul>\n<li data-list-item-id=\"e4ac190c2d01c7f9782f93e11736f2c30\">埋め込み：リンク先のページの内容をカード形式で表示します。</li>\n<li data-list-item-id=\"e9cf1ca165734076be1909bf9716abef0\">タイトル：リンク先のページのタイトルをリンクの文字にします。</li>\n<li data-list-item-id=\"e8d3b6cde5a17aaea60b85f05a30eeb40\">URL：URLをそのままリンクの文字にします。</li>\n</ul><h2 id=\"h_01M8R4GVSFT5CD71XZN49FFWN2\">リンクを挿入する</h2><ol>\n<li data-list-item-id=\"edda60682d4d370dc65fe53e69c59e555\">本文のリンクを入れたい位置をタップします。</li>\n<li data-list-item-id=\"e1c12e64f6107f4532c4f8002dafa4f75\">リンクのボタン<img class=\"wysiwyg-image-resized\" style=\"aspect-ratio: 40/40; width: 20px;\" src=\"https://hatena.zendesk.com/hc/article_attachments/64910408527897\" alt=\"link_icon.png\" width=\"40\" height=\"40\">をタップします。</li>\n<li data-list-item-id=\"e5e1a4beaeb32f125f066bec2efb79a18\">URLを入力します。リンク先のタイトルや埋め込みの情報が読み込まれます。</li>\n<li data-list-item-id=\"ecd8b6a92f04d6c552e7977643de68d60\">表示のしかたを選んで挿入します。</li>\n</ol><h2 id=\"h_01M8R4GVSHXPYP7X5J9ABJKP4T\">選択した文字にリンクを設定する</h2><ol>\n<li data-list-item-id=\"e8e65aa6bdb393988c965bf960a104bcf\">リンクにしたい文字を選択します。</li>\n<li data-list-item-id=\"e5b690ced791bdde35020a9e0cd5d8a11\">リンクのボタン<img class=\"wysiwyg-image-resized\" style=\"aspect-ratio: 40/40; width: 20px;\" src=\"https://hatena.zendesk.com/hc/article_attachments/64910408527897\" alt=\"link_icon.png\" width=\"40\" height=\"40\">をタップし、URLを入力して挿入します。</li>\n</ol>"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "article": {
+    "id": 63950008251289,
+    "url": "https://hatena.zendesk.com/api/v2/help_center/ja/articles/63950008251289.json",
+    "html_url": "https://hatena.zendesk.com/hc/ja/articles/63950008251289",
+    "author_id": 383252406071,
+    "comments_disabled": true,
+    "draft": false,
+    "promoted": false,
+    "position": 0,
+    "vote_sum": 0,
+    "vote_count": 0,
+    "upvote_count": 0,
+    "downvote_count": 0,
+    "section_id": 61848745375769,
+    "created_at": "2026-11-04T05:37:54Z",
+    "updated_at": "2026-12-03T05:59:33Z",
+    "name": "【はてなブログ】【iOSアプリ】iPadでアプリを使う",
+    "title": "【はてなブログ】【iOSアプリ】iPadでアプリを使う",
+    "source_locale": "ja",
+    "locale": "ja",
+    "outdated": false,
+    "outdated_locales": [],
+    "edited_at": "2026-12-03T05:20:35Z",
+    "user_segment_id": null,
+    "user_segment_ids": [],
+    "permission_group_id": 972331,
+    "content_tag_ids": [],
+    "label_names": [],
+    "body": "<p>iPadでは、画面の広さに合わせて表示レイアウトが変わります。</p><h2 id=\"h_01M6JGHX7Q7NR5QVP6FTRPQK6D\">画面の構成</h2><p>画面を横向きにするなど表示領域が広いときは、ブログ一覧、記事一覧、記事の内容が並んで表示されます。<br>画面サイズの大きいiPadで、左側の記事一覧を非表示にして記事を全画面で表示するには、画面左上の矢印ボタン<img class=\"wysiwyg-image-resized\" style=\"aspect-ratio: 80/80; width: 25px;\" src=\"https://hatena.zendesk.com/hc/article_attachments/64988376771481\" alt=\"expand.png\" width=\"80\" height=\"80\">をタップします。</p><h2 id=\"h_01M6JGHX7RT40K7MZGKQ6N0G36\">マルチタスク</h2><p>Split View、Slide Over、ステージマネージャで、ほかのアプリと並べて使えます。表示領域の幅に合わせて、表示する列の数が変わります。</p><p><br> </p>"
+  }
+}

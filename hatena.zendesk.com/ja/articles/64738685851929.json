@@ -1,0 +1,32 @@
+{
+  "article": {
+    "id": 64738685851929,
+    "url": "https://hatena.zendesk.com/api/v2/help_center/ja/articles/64738685851929.json",
+    "html_url": "https://hatena.zendesk.com/hc/ja/articles/64738685851929",
+    "author_id": 383252406071,
+    "comments_disabled": true,
+    "draft": false,
+    "promoted": false,
+    "position": 0,
+    "vote_sum": 0,
+    "vote_count": 0,
+    "upvote_count": 0,
+    "downvote_count": 0,
+    "section_id": 52153812940185,
+    "created_at": "2026-11-26T07:10:13Z",
+    "updated_at": "2026-12-03T02:47:54Z",
+    "name": "【はてなブログ】【Androidアプリ】購読中のブログを読む",
+    "title": "【はてなブログ】【Androidアプリ】購読中のブログを読む",
+    "source_locale": "ja",
+    "locale": "ja",
+    "outdated": false,
+    "outdated_locales": [],
+    "edited_at": "2026-12-03T02:47:54Z",
+    "user_segment_id": null,
+    "user_segment_ids": [],
+    "permission_group_id": 972331,
+    "content_tag_ids": [],
+    "label_names": [],
+    "body": "<p>「購読中」タブには、購読しているブログの新しい記事が表示されます。</p><h2 id=\"h_01M8B91MHD4XSM0JNSQS7C1RBS\">記事を読む</h2><ul>\n<li data-list-item-id=\"edbea128a0f113ce6144db3a0c438fe9e\">記事をタップすると、記事が開きます。戻る操作で一覧に戻ります。</li>\n<li data-list-item-id=\"ee901f07b543ee5de2b902a2d5e0bd335\">一覧を下に引っ張ると、最新の状態に更新します。</li>\n<li data-list-item-id=\"e73947a8254d122adac7248f7900b6de3\">下までスクロールすると、続きの記事を読み込みます。</li>\n</ul><h2 id=\"h_01M8B91MHE2J6PC4DHZ71AMX6M\">未読バッジ</h2><p>まだ読んでいない記事があると、「購読中」タブに未読のバッジが表示されます。</p><h2 id=\"h_01M8B91MHFBFKXC0ZHJ5M8EBDK\"> </h2>"
+  }
+}
