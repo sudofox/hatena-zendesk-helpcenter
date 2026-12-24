@@ -1,0 +1,32 @@
+{
+  "article": {
+    "id": 65701542792985,
+    "url": "https://hatena.zendesk.com/api/v2/help_center/ja/articles/65701542792985.json",
+    "html_url": "https://hatena.zendesk.com/hc/ja/articles/65701542792985",
+    "author_id": 383252406071,
+    "comments_disabled": true,
+    "draft": false,
+    "promoted": false,
+    "position": 0,
+    "vote_sum": 0,
+    "vote_count": 0,
+    "upvote_count": 0,
+    "downvote_count": 0,
+    "section_id": 52153812940185,
+    "created_at": "2026-12-23T05:24:13Z",
+    "updated_at": "2026-12-24T05:15:14Z",
+    "name": "【はてなブログ】【Androidアプリ】記事を書くときの記法を設定する（見たまま編集・はてな記法・Markdown）",
+    "title": "【はてなブログ】【Androidアプリ】記事を書くときの記法を設定する（見たまま編集・はてな記法・Markdown）",
+    "source_locale": "ja",
+    "locale": "ja",
+    "outdated": false,
+    "outdated_locales": [],
+    "edited_at": "2026-12-24T05:15:14Z",
+    "user_segment_id": null,
+    "user_segment_ids": [],
+    "permission_group_id": 972331,
+    "content_tag_ids": [],
+    "label_names": [],
+    "body": "<p dir=\"ltr\">Androidアプリ「はてなブログ」では、記事を書くときの記法を「編集モード」で選べます。</p><p dir=\"ltr\"><strong>記法を設定する</strong></p><ol dir=\"ltr\">\n<li data-list-item-id=\"e7969a191fd20a35f8b4ae0082e7965c1\">画面右上のアイコンをタップし、歯車のアイコン<img src=\"https://hatena.zendesk.com/hc/article_attachments/65701522268569\" alt=\"20251107171730.png\" width=\"21\" height=\"20\">からアプリの設定を開きます。</li>\n<li data-list-item-id=\"ed3ea062b907760d606e2ebff40439157\">「投稿設定」の「編集モード」をタップします。</li>\n<li data-list-item-id=\"e2ad45e22ec1d6332c01c5d57150be55d\">使いたい記法を選びます。</li>\n</ol><p dir=\"ltr\">設定したあとに新しい記事を作成すると、選んだ記法で書けます。</p><p dir=\"ltr\"><strong>選べる記法</strong></p><ul dir=\"ltr\">\n<li data-list-item-id=\"efa8eb499d5ef0a9a36e045e9d9094ab1\">ブログの設定に従う：Web版のブログ設定で選んでいる記法になります。</li>\n<li data-list-item-id=\"ef0415d8a682a5ef132a73b9bb7f2833a\">見たまま編集：文字の装飾や写真を、仕上がりに近い見た目で確認しながら書けます。記号を覚える必要がないため、はじめての方にもおすすめです。</li>\n<li data-list-item-id=\"e1b7b188abc267185c5c66cf923e26bff\">はてな記法：見出しは「*」など、はてな記法の記号を使って書きます。</li>\n<li data-list-item-id=\"eaf6347760ec225c58fef8fbdf09f739c\">Markdown：見出しは「#」など、Markdownの記号を使って書きます。</li>\n</ul><p dir=\"ltr\">それぞれの記法について詳しくは、Web版ヘルプの「<a href=\"https://help.hatenablog.com/entry/editing-mode\">編集モード</a>」をご覧ください。</p><p dir=\"ltr\"><strong>写真や見出しを入れると*や#の記号が表示されるときは</strong><br>記法がはてな記法かMarkdownになっています。見た目を確認しながら書きたい場合は、「見たまま編集」に変更してから、新しい記事を作成してください。</p><p dir=\"ltr\"><strong>ご注意</strong></p><ul dir=\"ltr\">\n<li data-list-item-id=\"e5f07b00f5dd6c4391760a4d28d6e33ce\">作成済みの記事の記法は、あとから変更できません。変更した設定は、新しく作成する記事に反映されます。</li>\n<li data-list-item-id=\"ed5a3e66734d47734e3d822c443197276\">見たまま編集では、記事の編集画面はダークモードになりません。</li>\n</ul>"
+  }
+}
